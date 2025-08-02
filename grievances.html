@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="keywords"
+      content="Public Grievance, Redressal, Nellore, TDP, Support, Government Schemes"
+    />
+    <meta
+      name="description"
+      content="Submit your grievance for redressal. Our team will connect you to the relevant officials for support."
+    />
+    <meta name="copyright" content="Vemireddy Prabhakar Reddy" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <title>
+      Public Grievance Redressal Form | ప్రజా ఫిర్యాదు పరిష్కార ఫారం
+    </title>
+
+    <link rel="icon" href="img/TDPLogo.png" />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/nice-select.css" />
+    <link rel="stylesheet" href="css/font-awesome.min.css" />
+    <link rel="stylesheet" href="css/icofont.css" />
+    <link rel="stylesheet" href="css/slicknav.min.css" />
+    <link rel="stylesheet" href="css/owl-carousel.css" />
+    <link rel="stylesheet" href="css/datepicker.css" />
+    <link rel="stylesheet" href="css/animate.min.css" />
+    <link rel="stylesheet" href="css/magnific-popup.css" />
+
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="custom.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        background-color: var(--light-bg);
+        margin: 0;
+        padding: 0;
+        line-height: 1.6;
+        color: var(--text-color);
+      }
+      .form-container {
+        background-color: var(--primary-color);
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+        width: 90%;
+        max-width: 650px;
+        margin: 40px auto;
+        text-align: center;
+        box-sizing: border-box;
+      }
+      .form-container h2 {
+        margin-bottom: 10px;
+        color: var(--secondary-color);
+        font-size: 2em;
+        font-weight: 700;
+      }
+      .form-container .explanation {
+        font-size: 1.1em;
+        color: var(--text-color);
+        margin-bottom: 25px;
+        background: rgba(255, 255, 255, 0.7);
+        border-radius: 8px;
+        padding: 10px 15px;
+      }
+      .form-container label {
+        display: block;
+        text-align: left;
+        margin: 8px 0 4px 2px;
+        font-weight: 500;
+      }
+      .form-container input,
+      .form-container textarea,
+      .form-container select {
+        width: 100%;
+        padding: 12px 15px;
+        margin: 8px 0 16px 0;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 1em;
+        box-sizing: border-box;
+      }
+      .form-container textarea {
+        resize: vertical;
+        min-height: 80px;
+      }
+      .form-container .checkbox-group,
+      .form-container .radio-group {
+        text-align: left;
+        margin-bottom: 16px;
+      }
+      .form-container .checkbox-group label,
+      .form-container .radio-group label {
+        display: inline-block;
+        margin-right: 15px;
+        font-weight: 400;
+      }
+      .form-container button {
+        background-color: var(--button-success);
+        color: white;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 1.1em;
+        font-weight: 600;
+        transition: background-color 0.3s ease;
+        margin-top: 15px;
+      }
+      .form-container button:hover {
+        background-color: var(--button-success-hover);
+      }
+      .vpr-image-container {
+        text-align: center;
+        margin-top: 30px;
+      }
+      .vpr-image-container img {
+        max-width: 160px;
+        width: 100%;
+        border-radius: 50%;
+        box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+        margin-bottom: 18px;
+      }
+      .te-txt {
+        color: #4b2e06 !important;
+        font-family: inherit;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Language Selection Popup -->
+    <div
+      id="language-popup"
+      style="
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 9999;
+        align-items: center;
+        justify-content: center;
+      "
+    >
+      <div
+        style="
+          background: #fffbe6;
+          padding: 32px 24px;
+          border-radius: 16px;
+          box-shadow: 0 4px 24px rgba(0, 0, 0, 0.18);
+          text-align: center;
+          max-width: 90vw;
+        "
+      >
+        <h2 style="margin-bottom: 18px">
+          Please select your language<br /><span style="font-size: 1.1em"
+            >దయచేసి మీ భాషను ఎంచుకోండి</span
+          >
+        </h2>
+        <button id="lang-en">English</button>
+        <button id="lang-te">తెలుగు</button>
+      </div>
+    </div>
+    <div class="header">
+      <div class="mobile-header">
+        <div class="left-images">
+          <img src="img/TDPLogo.png" alt="TDP" />
+        </div>
+        <div class="menu-toggle" id="mobile-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+      <nav class="nav-links" id="main-nav">
+        <a href="index.html" data-i18n="home">Home</a>
+        <a href="outmotives.html" data-i18n="our_initiatives"
+          >Our Initiatives</a
+        >
+        <a href="photogallary.html" data-i18n="media">Media</a>
+        <a href="citizen-feedback.html" data-i18n="contact_us">Contact Us</a>
+        <a href="blog-single.html" data-i18n="about">About</a>
+        <a href="grievances.html" data-i18n="grievances">Grievances</a>
+        <div class="dropdown-nav">
+          <a
+            href="#"
+            class="dropdown-toggle"
+            onclick="return false;"
+            data-i18n="join"
+            >Join</a
+          >
+          <div class="dropdown-content">
+            <a href="yuva-shakthi.html" data-i18n="yuva_shakthi_member"
+              >Yuva Shakthi Member</a
+            >
+            <a
+              href="scheme-eligibility.html"
+              data-i18n="schemes_eligibility_form"
+              >Schemes & Eligibility Form</a
+            >
+            <a href="volunteer.html" data-i18n="join_volunteer"
+              >Join as a Volunteer</a
+            >
+            <a
+              href="mahila-shakti-grievance.html"
+              data-i18n="mahila_shakti_grievance"
+              >Mahila Shakti Grievance</a
+            >
+            <a
+              href="social-media-grievance.html"
+              data-i18n="social_media_warriors"
+              >Social Media Warriors</a
+            >
+          </div>
+        </div>
+        <a href="signin.html" data-i18n="signin">Signin</a>
+      </nav>
+      <div class="right-image">
+        <img
+          src="img/header/alliance3.png"
+          alt="Alliance"
+          style="width: 60px; height: 40px"
+        />
+        <img src="img/header/srntr.png" alt="Sr NTR" />
+        <img src="img/header/cbn.png" alt="Chandra Babu Naidu" />
+        <img src="img/header/modi.png" alt="Modi" />
+        <img src="img/header/pspk.png" alt="Pawan Kalyan" />
+        <img src="img/header/lokesh.png" alt="Lokesh" />
+        <img src="/public/vpr4.png" alt="VPR" />
+      </div>
+    </div>
+
+    <div class="vpr-image-container">
+      <img src="/public/vpr4.png" alt="Vemireddy Prabhakar Reddy" />
+    </div>
+
+    <div class="form-container">
+      <h2>
+        Public Grievance Redressal Form<br />
+        <span style="font-size: 0.9em">ప్రజా ఫిర్యాదు పరిష్కార ఫారం</span>
+      </h2>
+      <div class="explanation">
+        "If you are facing any difficulty, injustice, or need support from
+        government schemes or departments, please fill out the grievance form.
+        Our team will assess the issue and connect you to the relevant
+        officials."
+        <br />
+        <span style="font-size: 0.97em">
+          మీరు ఏదైనా సమస్యను, అన్యాయాన్ని ఎదుర్కొంటున్నా లేదా ప్రభుత్వ
+          పథకాలు/శాఖల నుండి సహాయం అవసరమైతే, దయచేసి ఈ ఫారాన్ని పూరించండి. మా
+          బృందం మీ సమస్యను పరిశీలించి సంబంధిత అధికారులను కలిపిస్తుంది.
+        </span>
+      </div>
+      <form action="index.html" method="post" enctype="multipart/form-data">
+        <!-- A. Complainant Details -->
+        <label for="fullname">
+          Full Name /
+          <span style="font-size: 0.95em">పూర్తి పేరు</span>
+        </label>
+        <input type="text" name="fullname" id="fullname" required />
+
+        <label for="age">
+          Age /
+          <span style="font-size: 0.95em">వయస్సు</span>
+        </label>
+        <input type="number" name="age" id="age" min="1" max="120" required />
+
+        <label for="gender">
+          Gender /
+          <span style="font-size: 0.95em">లింగం</span>
+        </label>
+        <select name="gender" id="gender" required>
+          <option value="" disabled selected>
+            Select Gender / లింగాన్ని ఎంచుకోండి
+          </option>
+          <option value="male">Male / పురుషుడు</option>
+          <option value="female">Female / మహిళ</option>
+          <option value="other">Other / ఇతరులు</option>
+        </select>
+
+        <label for="mobile">
+          Mobile Number /
+          <span style="font-size: 0.95em">మొబైల్ నంబర్</span>
+        </label>
+        <input type="tel" name="mobile" id="mobile" required />
+
+        <label for="email">
+          Email ID (Optional) /
+          <span style="font-size: 0.95em">ఇమెయిల్ (ఐచ్ఛికం)</span>
+        </label>
+        <input type="email" name="email" id="email" />
+
+        <label for="address">
+          Address (Full with Mandal and Pin Code) /
+          <span style="font-size: 0.95em">చిరునామా (మండలం, పిన్ కోడ్ సహా)</span>
+        </label>
+        <input type="text" name="address" id="address" required />
+
+        <label for="caste">
+          Caste /
+          <span style="font-size: 0.95em">కులం</span>
+        </label>
+        <select name="caste" id="caste" required>
+          <option value="" disabled selected>
+            Select Caste / కులాన్ని ఎంచుకోండి
+          </option>
+          <option value="SC">SC / ఎస్సీ</option>
+          <option value="ST">ST / ఎస్టీ</option>
+          <option value="BC">BC / బీసీ</option>
+          <option value="OC">OC / ఓసీ</option>
+          <option value="Minority">Minority / మైనారిటీ</option>
+        </select>
+
+        <label for="aadhaar">
+          Aadhaar Number (Optional) /
+          <span style="font-size: 0.95em">ఆధార్ నంబర్ (ఐచ్ఛికం)</span>
+        </label>
+        <input type="text" name="aadhaar" id="aadhaar" maxlength="12" />
+
+        <!-- B. Nature of Grievance -->
+        <label for="grievance">
+          Nature of Grievance /
+          <span style="font-size: 0.95em">ఫిర్యాదు స్వభావం</span>
+        </label>
+        <select name="grievance" id="grievance" required>
+          <option value="" disabled selected>
+            Select Grievance / ఫిర్యాదును ఎంచుకోండి
+          </option>
+          <option value="Dispute">Dispute / వివాదం</option>
+          <option value="Pension Issues">
+            Pension Issues / పెన్షన్ సమస్యలు
+          </option>
+          <option value="Ration Card / Food Security">
+            Ration Card / Food Security / రేషన్ కార్డు / ఆహార భద్రత
+          </option>
+          <option value="Road/Drainage Infrastructure">
+            Road/Drainage Infrastructure / రోడ్డు/డ్రైనేజ్
+          </option>
+          <option value="Electricity / Water Supply">
+            Electricity / Water Supply / విద్యుత్ / నీటి సరఫరా
+          </option>
+          <option value="Housing">
+            Housing (PMAY, YSR Housing, etc.) / గృహం (PMAY, YSR హౌసింగ్)
+          </option>
+          <option value="Education">
+            Education (Scholarships, School Issues) / విద్య (విద్యార్థి వేతనాలు,
+            పాఠశాల సమస్యలు)
+          </option>
+          <option value="Health">
+            Health (PHCs, Hospitals, Aarogyasri) / ఆరోగ్యం (PHCs, ఆసుపత్రులు,
+            ఆరోగ్యశ్రీ)
+          </option>
+          <option value="Employment">
+            Employment (Job Cards, Unemployment Allowance) / ఉపాధి (జాబ్
+            కార్డులు, నిరుద్యోగ భృతి)
+          </option>
+          <option value="Social Security">
+            Social Security (Widow, Disabled, Senior Citizens) / సామాజిక భద్రత
+            (వితంతువులు, వికలాంగులు, వృద్ధులు)
+          </option>
+          <option value="SC/ST/BC Welfare">
+            SC/ST/BC Welfare / ఎస్సీ/ఎస్టీ/బీసీ సంక్షేమం
+          </option>
+          <option value="Women Protection">
+            Women Protection (Domestic Violence, Dowry, etc.) / మహిళా రక్షణ (గృహ
+            హింస, కట్నం)
+          </option>
+          <option value="Corruption / Harassment by Officials">
+            Corruption / Harassment by Officials / అవినీతి / అధికారుల వేధింపులు
+          </option>
+          <option value="Police-related Issues">
+            Police-related Issues / పోలీస్ సంబంధిత సమస్యలు
+          </option>
+          <option value="Land and Property Issues">
+            Land and Property Issues / భూమి, ఆస్తి సమస్యలు
+          </option>
+          <option value="Issues with Government Departments">
+            Issues with Government Departments / ప్రభుత్వ శాఖల సమస్యలు
+          </option>
+          <option value="Others">
+            Others (please specify below) / ఇతరులు (దయచేసి వివరించండి)
+          </option>
+        </select>
+        <input
+          type="text"
+          name="grievance_other"
+          placeholder="Others (please specify) / ఇతరులు (దయచేసి వివరించండి)"
+        />
+
+        <!-- C. Details of the Problem -->
+        <label for="details">
+          Details of the Problem /
+          <span style="font-size: 0.95em">సమస్య వివరాలు</span>
+        </label>
+        <textarea name="details" id="details" rows="4" required></textarea>
+
+        <label for="attachments">
+          Attachments/Proof (Images/PDF) /
+          <span style="font-size: 0.95em"
+            >అటాచ్మెంట్లు/సాక్ష్యాలు (చిత్రాలు/PDF)</span
+          >
+        </label>
+        <input
+          type="file"
+          name="attachments"
+          id="attachments"
+          accept=".jpg,.jpeg,.png,.pdf"
+          multiple
+        />
+
+        <!-- D. Is it Political Sensitive? -->
+        <label>
+          Is it Politically Sensitive? /
+          <span style="font-size: 0.95em">ఇది రాజకీయంగా సున్నితమైనదా?</span>
+        </label>
+        <div class="radio-group">
+          <label>
+            <input
+              type="radio"
+              name="political_sensitive"
+              value="Yes"
+              required
+            />
+            Yes / అవును
+          </label>
+          <label>
+            <input
+              type="radio"
+              name="political_sensitive"
+              value="No"
+              required
+            />
+            No / కాదు
+          </label>
+        </div>
+
+        <div id="political-details" style="display: none">
+          <label for="parties">
+            If Yes, Are both parties involved?<br />
+            <span style="font-size: 0.95em"
+              >అవును అయితే, రెండు పార్టీలూ సంబంధమున్నాయా?</span
+            >
+          </label>
+          <select name="parties" id="parties">
+            <option value="" disabled selected>
+              Select Party / పార్టీని ఎంచుకోండి
+            </option>
+            <option value="YSRCP">YSRCP</option>
+            <option value="TDP">TDP</option>
+            <option value="JSP">JSP</option>
+            <option value="INC">INC</option>
+            <option value="Others">Others / ఇతరులు</option>
+          </select>
+
+          <label>
+            Do you want it to be handled anonymously?<br />
+            <span style="font-size: 0.95em"
+              >మీ పేరు రహస్యంగా ఉంచాలనుకుంటున్నారా?</span
+            >
+          </label>
+          <div class="radio-group">
+            <label>
+              <input type="radio" name="anonymous" value="Yes" /> Yes / అవును
+            </label>
+            <label>
+              <input type="radio" name="anonymous" value="No" /> No / కాదు
+            </label>
+          </div>
+        </div>
+
+        <div id="dispute-details" style="display: none; margin-bottom: 16px">
+          <label for="opponent_name">
+            Name of Opponent /
+            <span style="font-size: 0.95em">వ్యతిరేక పార్టీ పేరు</span>
+          </label>
+          <input type="text" name="opponent_name" id="opponent_name" />
+
+          <label for="opponent_phone">
+            Opponent Phone Number /
+            <span style="font-size: 0.95em">వ్యతిరేక పార్టీ ఫోన్ నంబర్</span>
+          </label>
+          <input type="tel" name="opponent_phone" id="opponent_phone" />
+
+          <label for="opponent_details">
+            Opponent Details /
+            <span style="font-size: 0.95em">వ్యతిరేక పార్టీ వివరాలు</span>
+          </label>
+          <textarea
+            name="opponent_details"
+            id="opponent_details"
+            rows="2"
+          ></textarea>
+        </div>
+
+        <button type="submit">
+          Submit /
+          <span style="font-size: 0.95em">సమర్పించండి</span>
+        </button>
+      </form>
+    </div>
+
+    <footer id="footer" class="footer">
+      <div style="justify-content: center">
+        <footer id="footer" class="footer">
+          <!-- Footer Top -->
+          <div class="footer-top">
+            <div class="container">
+              <div class="row">
+                <div
+                  class="col-lg-3 col-md-6 col-12 order-lg-1 order-md-1 order-2"
+                >
+                  <div class="single-footer">
+                    <h2 data-i18n="about_us">About Us</h2>
+                    <p data-i18n="about_us_desc">
+                      We are committed to making a positive impact on society
+                      through our objectives and initiatives. Join us in our
+                      mission for a better tomorrow.
+                    </p>
+                    <!-- Social -->
+                    <ul class="social">
+                      <li>
+                        <a
+                          href="https://www.facebook.com/vemireddyprabhakarreddy"
+                          target="_blank"
+                          ><i class="icofont-facebook"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a
+                          href="https://www.instagram.com/vemireddyprabhakarreddy"
+                          target="_blank"
+                          ><i class="icofont-instagram"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a href="https://x.com/VemireddyVpr" target="_blank"
+                          ><i class="icofont-twitter"></i
+                        ></a>
+                      </li>
+                    </ul>
+                    <!-- End Social -->
+                  </div>
+                </div>
+                <div
+                  class="col-lg-3 col-md-6 col-12 order-lg-2 order-md-2 order-1"
+                >
+                  <div class="single-footer f-link">
+                    <h2 data-i18n="quick_links">Quick Links</h2>
+                    <div class="row">
+                      <div class="col-lg-6 col-md-6 col-12">
+                        <ul>
+                          <li>
+                            <a href="index.html"
+                              ><i
+                                class="fa fa-caret-right"
+                                aria-hidden="true"
+                                data-i18n="home"
+                              ></i
+                              >Home</a
+                            >
+                          </li>
+                          <li>
+                            <a href="contact.html"
+                              ><i
+                                class="fa fa-caret-right"
+                                aria-hidden="true"
+                                data-i18n="about_us_link"
+                              ></i
+                              >About Us</a
+                            >
+                          </li>
+                          <li>
+                            <a href="outmotives.html"
+                              ><i
+                                class="fa fa-caret-right"
+                                aria-hidden="true"
+                                data-i18n="motive"
+                              ></i
+                              >Motive</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="col-lg-3 col-md-6 col-12 order-lg-3 order-md-3 order-3"
+                >
+                  <div class="single-footer">
+                    <h2 data-i18n="newsletter">Newsletter</h2>
+                    <p data-i18n="newsletter_desc">
+                      Subscribe to our newsletter for the latest updates and
+                      news.
+                    </p>
+                    <form
+                      action="mail/mail.php"
+                      method="get"
+                      target="_blank"
+                      class="newsletter-inner"
+                    >
+                      <input
+                        name="email"
+                        placeholder="Email Address"
+                        class="common-input"
+                        onfocus="this.placeholder = ''"
+                        onblur="this.placeholder = 'Your email address'"
+                        required=""
+                        type="email"
+                      />
+                      <button class="button">
+                        <i class="icofont icofont-paper-plane"></i>
+                      </button>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--/ End Footer Top -->
+          <!-- Copyright -->
+          <div class="copyright">
+            <div class="container">
+              <div class="row">
+                <div class="col-lg-12 col-md-12 col-12">
+                  <div class="copyright-content">
+                    <p data-i18n="copyright">
+                      © Copyright 2024 |
+                      <a href="privacy-policy.html" target="_blank"
+                        >Privacy Policy</a
+                      >
+                      | All Rights Reserved by Vemireddy Prabhakar Reddy
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--/ End Copyright -->
+        </footer>
+      </div>
+    </footer>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/jquery-migrate-3.0.0.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/slicknav.min.js"></script>
+    <script src="js/owl-carousel.js"></script>
+    <script src="js/datepicker.js"></script>
+    <script src="js/magnific-popup.js"></script>
+    <script src="js/pagescroll.min.js"></script>
+    <script src="js/active.js"></script>
+    <script type="module" src="js/supabaseClient.js"></script>
+    <script type="module" src="js/grievances.js"></script>
+
+    <script>
+      // JavaScript for the mobile menu toggle
+      document
+        .getElementById("mobile-menu")
+        .addEventListener("click", function () {
+          var nav = document.getElementById("main-nav");
+          this.classList.toggle("active");
+          nav.classList.toggle("active");
+        });
+
+      // Show/hide political details
+      document.addEventListener("DOMContentLoaded", function () {
+        var radios = document.getElementsByName("political_sensitive");
+        var details = document.getElementById("political-details");
+        radios.forEach(function (radio) {
+          radio.addEventListener("change", function () {
+            if (this.value === "Yes") {
+              details.style.display = "block";
+            } else {
+              details.style.display = "none";
+            }
+          });
+        });
+      });
+    </script>
+
+    <script>
+      // ...existing code...
+
+      document.addEventListener("DOMContentLoaded", function () {
+        // ...existing code...
+
+        // Show/hide dispute details
+        var grievanceSelect = document.getElementById("grievance");
+        var disputeDetails = document.getElementById("dispute-details");
+        grievanceSelect.addEventListener("change", function () {
+          if (this.value === "Dispute") {
+            disputeDetails.style.display = "block";
+          } else {
+            disputeDetails.style.display = "none";
+          }
+        });
+      });
+
+      // ...existing code...
+    </script>
+
+    <script type="module">
+      import { translations } from "./js/translations.js";
+
+      function setLanguage(lang) {
+        sessionStorage.setItem("lang", lang);
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (translations[lang][key]) {
+            el.innerHTML = translations[lang][key];
+          }
+        });
+      }
+
+      function isMobileMenuOpen() {
+        const menu = document.getElementById("mobile-menu");
+        const nav = document.getElementById("main-nav");
+        return (
+          menu.classList.contains("active") || nav.classList.contains("active")
+        );
+      }
+
+      function updateLanguagePopupVisibility() {
+        const lang = sessionStorage.getItem("lang");
+        const popup = document.getElementById("language-popup");
+        if (isMobileMenuOpen()) {
+          popup.style.display = "none";
+        } else {
+          if (!lang) {
+            popup.style.display = "flex";
+          } else {
+            popup.style.display = "none";
+          }
+        }
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        updateLanguagePopupVisibility();
+        const lang = sessionStorage.getItem("lang");
+        if (lang) setLanguage(lang);
+      });
+
+      document.getElementById("lang-en").onclick = () => {
+        setLanguage("en");
+        document.getElementById("language-popup").style.display = "none";
+      };
+      document.getElementById("lang-te").onclick = () => {
+        setLanguage("te");
+        document.getElementById("language-popup").style.display = "none";
+      };
+
+      // Mobile menu toggle
+      document
+        .getElementById("mobile-menu")
+        .addEventListener("click", function () {
+          var nav = document.getElementById("main-nav");
+          this.classList.toggle("active");
+          nav.classList.toggle("active");
+          updateLanguagePopupVisibility();
+        });
+
+      // Hide language popup when resizing if mobile menu is open/closed
+      window.addEventListener("resize", updateLanguagePopupVisibility);
+    </script>
+  </body>
+</html>
